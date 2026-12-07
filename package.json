@@ -1,0 +1,61 @@
+{
+  "name": "@codewithjuber/certify",
+  "version": "0.1.0",
+  "description": "Yes/no answers that ship with a certificate an independent checker re-verifies: graph reachability, finite-state-machine equivalence, a clarify-first rule and signed CI receipts. Zero dependencies.",
+  "keywords": [
+    "certificate",
+    "verification",
+    "reachability",
+    "finite-state-machine",
+    "equivalence-checking",
+    "proof-carrying",
+    "zero-dependency"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./src/certify/index.js",
+    "./core": "./src/certify/core.js",
+    "./reach": "./src/certify/reach.js",
+    "./fsm": "./src/certify/fsm.js",
+    "./clarify": "./src/certify/clarify.js",
+    "./receipts": "./src/certify/receipts.js",
+    "./ci-attention": "./src/certify/ci_attention.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "brand.json",
+    "data/ci_attention.json",
+    "src/brand.js",
+    "src/certify/ci_attention.js",
+    "src/certify/clarify.js",
+    "src/certify/core.js",
+    "src/certify/fsm.js",
+    "src/certify/index.js",
+    "src/certify/reach.js",
+    "src/certify/receipts.js"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/certify_ci_attention.test.js test/certify_clarify.test.js test/certify_core.test.js test/certify_fsm.test.js test/certify_index.test.js test/certify_reach.test.js test/certify_receipts.test.js"
+  },
+  "author": "CodeWithJuber",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CodeWithJuber/certify.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CodeWithJuber/certify/issues"
+  },
+  "homepage": "https://github.com/CodeWithJuber/certify#readme",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "forgekit": {
+    "commit": "ba66a3321ae0e1342006974a7fc603826bac1976",
+    "treeHash": "5eecc6ab84afa742fff5e301e90fc79dd8bd5665d2b8d252199e09daeba0d11d"
+  }
+}

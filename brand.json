@@ -1,0 +1,6 @@
+{
+  "brand": "Certify",
+  "cli": "certify",
+  "pkg": "@codewithjuber/certify",
+  "home": "~/.certify"
+}
